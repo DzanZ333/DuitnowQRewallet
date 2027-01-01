@@ -1,44 +1,27 @@
 <div align="center">
 
-<br />
-
 # DuitNow QR Wallet
 
-<p>Modern offline-first Android app for organizing and paying with multiple Malaysian DuitNow QR codes.</p>
+Modern offline-first Android app (Kotlin + Jetpack Compose) for organizing and paying with Malaysian DuitNow QR codes.
 
 </div>
 
-## Features
+## Download & Build APK
 
-- Dark-mode first Material 3 UI with stacked swipeable DuitNow QR card deck
-- Profiles / contacts with multiple QR codes per profile
-- Synchronized bank chips + two-way selection with the card deck
-- Temporary gallery copy + launch Malaysian banking / e-wallet apps
-- Offline-first Room database (no cloud upload)
-- EMVCo / DuitNow QR TLV parser
-- Import via camera (ML Kit) or gallery
+1. Download ZIP from this repo (Code → Download ZIP)
+2. Extract and open the folder in **Android Studio**
+3. Let Gradle sync
+4. Build → Build Bundle(s) / APK(s) → Build APK(s)
+5. APK will be in `app/build/outputs/apk/debug/`
 
-## Tech Stack
+**Requirements:** Android Studio (latest), JDK 17
 
-- Kotlin
-- Jetpack Compose + Material 3
-- Room Database
-- CameraX + ML Kit Barcode Scanning
-- ZXing (QR generation)
+## Features (in progress)
 
-## Getting Started
+- Dark mode Material 3 UI
+- Stacked swipeable DuitNow QR card deck
+- Room database (offline-first)
+- EMVCo / DuitNow QR parser
+- Temporary gallery copy for bank apps
 
-1. Clone the repo
-2. Open in Android Studio
-3. Sync Gradle and run on a device / emulator (API 26+)
-
-## Project Structure
-
-```
-app/src/main/java/com/example/duitnowwallet/
-├── data/
-├── ui/
-└── util/
-```
-
-See the source under `app/` for the full implementation of the card deck, Room entities, parser, and gallery helper.
+Project is a starter. Open in Android Studio to complete and generate the APK.
